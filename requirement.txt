@@ -1,0 +1,8 @@
+tensorflow
+fastapi
+uvicorn
+streamlit
+streamlit-drawable-canvas
+opencv-python
+numpy
+requests
